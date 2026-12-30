@@ -1,7 +1,7 @@
 module github.com/kittizz/sentence-cipher
 
-go 1.19
+go 1.22
 
 require github.com/gopherjs/gopherjs v1.19.0-beta2
 
-require github.com/andybalholm/brotli v1.1.0
+require github.com/andybalholm/brotli v1.2.7
